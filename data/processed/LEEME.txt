@@ -1,0 +1,1 @@
+Aquí se guardan los datos ya limpios (se generan al ejecutar el código).

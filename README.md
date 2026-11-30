@@ -24,9 +24,10 @@ prediccion-nota-examen/
 │   ├── raw/          # datos originales, sin tocar
 │   └── processed/    # datos ya limpios
 ├── notebooks/        # pruebas y análisis
-├── src/              # código del proyecto
-├── models/           # modelos entrenados
+├── src/              # código: entrenar.py y predecir.py
+├── models/           # modelo entrenado
 ├── reports/          # resultados y gráficas
+├── docs/             # documentación y decisiones de diseño
 ├── requirements.txt
 ├── .gitignore
 └── README.md
@@ -38,12 +39,19 @@ prediccion-nota-examen/
 3. Activarlo (Windows: `venv\Scripts\activate`, Linux/Mac: `source venv/bin/activate`)
 4. Instalar las librerías: `pip install -r requirements.txt`
 
-## Uso
+## Entrenamiento
 Desde la carpeta principal del proyecto:
 ```
 python src/entrenar.py
 ```
-El script carga los datos, entrena una regresión lineal, muestra el error medio y predice la nota de un alumno de ejemplo.
+Carga los datos, entrena una regresión lineal, muestra el error medio y guarda el modelo en `models/modelo.joblib`.
+
+## Predicciones
+Una vez entrenado el modelo:
+```
+python src/predecir.py
+```
+El programa pide las horas de estudio, la asistencia y las horas de sueño, y muestra la nota predicha.
 
 ## Limitaciones
 - Pocos datos (40 alumnos), el modelo no es fiable en la práctica.
