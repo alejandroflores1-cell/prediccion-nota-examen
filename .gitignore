@@ -1,0 +1,30 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Cachés de Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Configuración de IDEs
+.vscode/
+.idea/
+
+# Ficheros temporales y del sistema
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Modelos entrenados
+models/*
+!models/LEEME.txt
+
+# Datos procesados (se pueden volver a generar)
+data/processed/*
+!data/processed/LEEME.txt
+
+# Claves y configuración personal
+.env
